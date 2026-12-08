@@ -1,0 +1,4 @@
+Received Rs.1000 from Acc 101
+Interest Rs.180
+Deposited Rs.1000
+Transferred Rs.1000 to Acc 101
